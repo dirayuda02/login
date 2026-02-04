@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Aplikasi Absensi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📋 Aplikasi Absensi</h1>
+
+    <form id="absenForm">
+        <input type="text" id="nama" placeholder="Masukkan Nama" required>
+
+        <select id="status" required>
+            <option value="">-- Pilih Status --</option>
+            <option value="Hadir">Hadir</option>
+            <option value="Izin">Izin</option>
+            <option value="Sakit">Sakit</option>
+            <option value="Alpha">Alpha</option>
+        </select>
+
+        <button type="submit">Absen</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>Status</th>
+                <th>Tanggal</th>
+                <th>Jam</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="dataAbsen"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
